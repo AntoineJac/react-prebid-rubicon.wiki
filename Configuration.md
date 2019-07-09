@@ -8,6 +8,8 @@
   * [Size Mappings](#size-mappings)
   * [Custom Events](#custom-events)
 * [Global Prebid Configuration](#global-prebid-configuration)
+  * [Data](#dataPrebid)
+  * [SRA](#singleRequest)
 * [Slot GPT Configuration](#slot-gpt-configuration)
   * [ID](#id)
   * [Slot Path](#slot-path)
@@ -253,6 +255,40 @@ const config = {
 
 **See also**: [pbjs.setConfig](http://prebid.org/dev-docs/publisher-api-reference.html#module_pbjs.setConfig) (Prebid.js
 API reference)
+
+### Data
+
+`config.dataPrebid`
+
+The object to pass the data to DM wrapper and give option to pass the data to the different prebid bidders.
+
+**Optional**
+
+**Type**: Object
+
+**Example**:
+
+```javascript
+const config = {
+  slots: [],
+  dataPrebid: {
+    visitor: {
+      testVisitorData: "testVisitorData"
+    } 
+  }
+};
+```
+
+### SRA
+
+`config.singleRequest`
+
+The option to enable or disable DFP singleRequest for refresh calls.
+
+**Optional**
+
+**Type**: Bool
+
 
 ## Slot GPT Configuration
 
