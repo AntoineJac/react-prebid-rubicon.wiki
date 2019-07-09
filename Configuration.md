@@ -8,8 +8,8 @@
   * [Size Mappings](#size-mappings)
   * [Custom Events](#custom-events)
 * [Global Prebid Configuration](#global-prebid-configuration)
-  * [Data](#dataPrebid)
-  * [SRA](#singleRequest)
+  * [Data](#data-prebid)
+  * [SRA](#single-request)
 * [Slot GPT Configuration](#slot-gpt-configuration)
   * [ID](#id)
   * [Slot Path](#slot-path)
@@ -288,6 +288,8 @@ The option to enable or disable DFP singleRequest for refresh calls.
 **Optional**
 
 **Type**: Bool
+
+**Example**:
 
 
 ## Slot GPT Configuration
